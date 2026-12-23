@@ -1411,6 +1411,23 @@ hr {
   background-color: #e63a69;
 }
 
+.project-two-col .project-col-body .concept-color .smil-main {
+  background-color: #ae526d;
+}
+
+.project-two-col .project-col-body .concept-color .smil-sub {
+  background-color: #fff6f8;
+  box-shadow: var(--shadow);
+}
+
+.project-two-col .project-col-body .concept-color .smil-black {
+  background-color: #4d4d4d;
+}
+
+.project-two-col .project-col-body .concept-color .smil-ac {
+  background-color: #21b572;
+}
+
 .project-two-col .project-col-body .sub {
   width: 30%;
 }
