@@ -1,0 +1,230 @@
+/* ── about ── */
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  width: 100%;
+}
+
+.about-photo {
+  min-height: 48svh;
+  /* max-width: 860px; */
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+
+.about-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.about-info {
+  display: grid;
+  grid-template-rows: auto auto 1fr;
+  gap: 20px;
+}
+
+.info-card {
+  padding: 34px 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.label {
+  margin: 0 0 24px;
+  color: var(--muted);
+  font-size: 14px;
+  font-family: var(--ENtext);
+
+}
+
+.name-box {
+  text-align: right;
+}
+
+.name-box h2 {
+  margin: 0;
+  font-size: clamp(36px, 4vw, 64px);
+  font-weight: 500;
+}
+
+.name-box span {
+  display: inline-block;
+  margin-top: 10px;
+  color: #666;
+  font-size: 18px;
+  font-family: var(--ENtext);
+}
+
+.profile-text {
+  width: min(100%, 420px);
+  margin-left: auto;
+}
+
+.profile-text p {
+  margin: 0 0 18px;
+  font-size: clamp(14px, 1.1vw, 18px);
+  line-height: 2;
+  text-align: justify;
+}
+
+/* ── skills ── */
+.skill-card {
+  padding: 28px 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.skill-categories {
+  display: flex;
+  flex-direction: column;
+}
+
+.skill-category {
+  padding: 20px 0;
+  border-top: 1px solid rgba(140, 140, 140, 0.3);
+}
+
+.skill-category:first-child {
+  padding-top: 0;
+  border-top: none;
+}
+
+.skill-category:last-child {
+  padding-bottom: 0;
+}
+
+.skill-category-label {
+  margin: 0 0 14px;
+  font-family: var(--ENtext);
+  font-size: 13px;
+  color: var(--muted);
+  letter-spacing: 0.06em;
+}
+
+.skill-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px 0;
+}
+
+/* ロゴを上、ツール名を下に中央揃え。項目間は縦の区切り線 */
+.skill-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-width: 0;
+  min-height: 96px;
+  padding: 0 8px;
+  border-left: 1px solid rgba(140, 140, 140, 0.3);
+  text-align: center;
+}
+
+.skill-item:nth-child(4n + 1) {
+  border-left: none;
+}
+
+.skill-logo {
+  flex: 0 0 auto;
+  width: 52px;
+  height: 52px;
+  object-fit: contain;
+}
+
+.skill-name {
+  font-family: var(--ENtext);
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text);
+  letter-spacing: 0.02em;
+  line-height: 1.3;
+  white-space: nowrap;
+}
+
+/* 注記・クレジット */
+.skill-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin-top: 24px;
+  padding-top: 20px;
+  border-top: 1px solid rgba(140, 140, 140, 0.3);
+  color: var(--muted);
+}
+
+.skill-note-icon {
+  flex: 0 0 auto;
+  width: 20px;
+  height: 20px;
+  color: #4a5068;
+}
+
+.about-info {
+  grid-template-rows: auto 1fr;
+}
+
+.about-skill {
+  width: 100%;
+  margin: 20px 0;
+}
+
+.skill-note-body p {
+  margin: 0 0 4px;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.skill-note-body .skill-credits {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px 20px;
+  margin: 8px 0 0;
+  font-family: var(--ENtext);
+}
+
+.skill-note-body a {
+  color: inherit;
+  text-decoration: underline;
+}
+
+.skill-note-body a:hover {
+  color: var(--accent);
+}
+
+/* タブレット：3列 */
+@media (max-width: 1023px) {
+  .skill-list {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .skill-item:nth-child(4n + 1) {
+    border-left: 1px solid rgba(140, 140, 140, 0.3);
+  }
+
+  .skill-item:nth-child(3n + 1) {
+    border-left: none;
+  }
+}
+
+/* スマートフォン：2列 */
+@media (max-width: 767px) {
+  .skill-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .skill-item:nth-child(3n + 1) {
+    border-left: 1px solid rgba(140, 140, 140, 0.3);
+  }
+
+  .skill-item:nth-child(2n + 1) {
+    border-left: none;
+  }
+}

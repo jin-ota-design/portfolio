@@ -1,0 +1,59 @@
+:root {
+  --bg: #F0F1F5;
+  --panel: #e4e4e4;
+  --white: #ffffff;
+  --text: #101b11;
+  --muted: #8c8c8c;
+  --accent: #67c86f;
+  --radius: 14px;
+  --shadow: 3.5px 6px 7px 0px rgba(208, 208, 208, 0.5), -3.5px -6px 7px 0px white;
+  --header-h: 88px;
+  --container: min(100% - 24px, 1440px);
+  --ENtext: "Futura PT", "Futura", Arial, sans-serif;
+  --JPtext: "Zen Kaku Gothic New", sans-serif;
+
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+ul,
+ol,
+li {
+  list-style: none;
+}
+
+body {
+  margin: 0;
+  font-family: "Zen Kaku Gothic New", sans-serif;
+  color: var(--text);
+  background: var(--bg);
+  overflow-x: hidden;
+}
+
+img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font: inherit;
+}
+
+.page-main {
+  width: 100%;
+  background: var(--bg);
+}
